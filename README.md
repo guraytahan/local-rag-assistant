@@ -69,6 +69,10 @@ fully offline.
 - Known finding: on unanswerable questions the small model may fabricate
   a source name while refusing; documented in test results.
 
+## Team 
+- Melisa Zeynep Sarıgüzel
+- Güray Tahan
+
 ## References
 
 - Microsoft Learn: Tutorial — Build a RAG application (Foundry Local)
