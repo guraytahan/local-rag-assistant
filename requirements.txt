@@ -1,0 +1,5 @@
+# Windows'ta donanım hızlandırma icin bunun yerine: foundry-local-sdk-winml
+# (ikisini AYNI ortama kurma - onnxruntime cakismasi olur)
+foundry-local-sdk
+fastapi
+uvicorn

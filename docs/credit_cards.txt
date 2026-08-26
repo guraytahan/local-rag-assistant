@@ -1,0 +1,9 @@
+Credit Cards
+
+A credit card allows the holder to make purchases using borrowed money up to a credit limit set by the bank. At the end of each billing cycle, the bank issues a statement listing all transactions, the total amount owed, the minimum payment, and the payment due date.
+
+If the cardholder pays the full statement balance by the due date, no interest is charged on purchases. This interest-free window is called the grace period. If only part of the balance is paid, interest accrues on the remaining amount, and credit card interest rates are typically much higher than consumer loan rates.
+
+The minimum payment is the smallest amount the cardholder must pay to keep the account in good standing. Paying only the minimum keeps the account current but causes the debt to grow slowly due to interest, so it is considered a costly way to manage credit card debt.
+
+Cash advances allow withdrawing cash using a credit card, but they usually start accruing interest immediately, without a grace period, and often involve an extra fee. Responsible credit card use means paying the full balance on time, keeping utilization well below the limit, and avoiding cash advances.

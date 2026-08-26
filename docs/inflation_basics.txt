@@ -1,0 +1,9 @@
+Inflation
+
+Inflation is the general increase in prices over time, which reduces the purchasing power of money. If annual inflation is 10 percent, a basket of goods that cost 100 units of currency last year costs about 110 units this year.
+
+Inflation is most commonly measured with the Consumer Price Index (CPI), which tracks the price of a representative basket of goods and services that households buy, such as food, housing, transportation, and clothing. The percentage change in the CPI over twelve months is the annual inflation rate.
+
+The real interest rate is the nominal interest rate minus inflation. If a deposit pays 15 percent interest but inflation is 20 percent, the real return is negative: the money grows in nominal terms but buys less than before. This is why savers compare deposit rates with expected inflation.
+
+Central banks aim to keep inflation low and stable, often targeting a specific level. Their main tool is the policy interest rate: raising rates cools demand and slows price increases, while cutting rates stimulates demand. Very high inflation distorts planning, hurts people on fixed incomes, and erodes trust in the currency.

@@ -1,0 +1,9 @@
+Payment Systems
+
+Payment systems are the infrastructure that moves money between bank accounts. The main categories are traditional bank transfers, instant payment systems, card networks, and international transfers.
+
+A domestic bank transfer moves money between accounts at different banks within the same country. Traditional transfers are processed in batches during business hours, so a transfer sent in the evening may only arrive the next business day. Transfers between accounts at the same bank are usually immediate.
+
+Instant payment systems settle transfers within seconds, 24 hours a day, 7 days a week, including weekends and holidays. Many countries have introduced such systems; they typically have per-transaction limits but are ideal for urgent, low-value payments between individuals.
+
+International transfers commonly use the SWIFT network, which is a secure messaging system that banks use to send payment instructions across borders. SWIFT transfers can take one to five business days and often involve correspondent banks and additional fees. Card networks such as Visa and Mastercard operate separately: they authorize and settle payments made with debit and credit cards between the cardholder's bank and the merchant's bank.

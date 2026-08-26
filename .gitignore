@@ -1,0 +1,9 @@
+# Python sanal ortami ve derleme artiklari
+.venv/
+__pycache__/
+
+# macOS sistem dosyalari
+.DS_Store
+
+# ingest.py ile yeniden uretilebilir veritabani
+knowledge.db

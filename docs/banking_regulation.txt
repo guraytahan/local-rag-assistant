@@ -1,0 +1,9 @@
+Banking Regulation and Safety
+
+Banks are among the most heavily regulated businesses because they hold public deposits and are central to the economy. Regulation aims to keep banks solvent, protect customers, and prevent financial crime.
+
+A central bank issues the national currency, sets the policy interest rate, and acts as the lender of last resort to banks facing temporary liquidity problems. Separate supervisory authorities license banks, set capital requirements, and inspect their risk management. Capital requirements force banks to fund part of their assets with their own capital, so that losses hit shareholders before depositors.
+
+Deposit insurance protects customers if a bank fails. Deposits are guaranteed by a public insurance fund up to a legal limit per person per bank, so small savers do not lose their money in a bank failure. Amounts above the limit are not guaranteed.
+
+Banks must also follow know-your-customer (KYC) and anti-money-laundering (AML) rules. KYC requires verifying the identity of every customer before opening an account. AML requires monitoring transactions and reporting suspicious activity to the financial intelligence authority. These rules make it harder to use the banking system for crime.

@@ -1,0 +1,9 @@
+Deposit Accounts
+
+A deposit account is a bank account that allows customers to store money securely and withdraw it when needed. The most common types are checking accounts, savings accounts, and time deposits. Each type serves a different purpose and offers a different balance between accessibility and interest earnings.
+
+A checking account (also called a current account) is designed for daily transactions. It typically pays little or no interest, but money can be deposited and withdrawn at any time without restrictions. Salaries are usually paid into checking accounts, and debit cards and bill payments are linked to them.
+
+A savings account pays interest on the balance while still allowing relatively easy access to funds. Interest rates on savings accounts are usually modest, and some banks limit the number of free withdrawals per month.
+
+A time deposit (also called a term deposit or certificate of deposit) locks the money for a fixed period, such as one month, six months, or one year. In return, the bank pays a higher interest rate than a savings account. If the customer withdraws the money before the maturity date, they usually lose most or all of the accrued interest.

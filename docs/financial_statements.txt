@@ -1,0 +1,9 @@
+Basic Financial Statements
+
+Companies and banks report their financial position using standard financial statements. The three core statements are the balance sheet, the income statement, and the cash flow statement.
+
+The balance sheet is a snapshot at a single date. It lists assets (what the company owns, such as cash, loans given, and buildings), liabilities (what it owes, such as customer deposits and borrowings), and equity (the owners' share). The balance sheet always balances: assets equal liabilities plus equity.
+
+The income statement covers a period, such as a quarter or a year. It shows revenues, expenses, and the resulting profit or loss. For a bank, the most important line is net interest income: the difference between the interest earned on loans and the interest paid on deposits.
+
+The cash flow statement shows how cash moved during the period, split into operating, investing, and financing activities. A company can report an accounting profit while still running out of cash, which is why analysts read the cash flow statement together with the income statement.

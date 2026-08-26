@@ -1,0 +1,9 @@
+Loans and Credit
+
+A loan is a sum of money that a bank lends to a customer, who agrees to repay it over time with interest. The original amount borrowed is called the principal. The repayment is usually divided into monthly installments that cover both principal and interest.
+
+Consumer loans are general-purpose loans for personal needs such as education, weddings, or home renovation. Mortgage loans are long-term loans used to buy real estate; the property itself serves as collateral, meaning the bank can seize it if the borrower fails to repay. Auto loans work similarly, with the vehicle as collateral.
+
+Banks evaluate loan applications using credit scoring. A credit score summarizes a customer's borrowing history, including whether past payments were made on time, how much debt the customer currently has, and how long they have used credit. A higher score means lower risk for the bank and usually results in better interest rates for the borrower.
+
+The interest rate on a loan can be fixed or variable. A fixed rate stays the same for the entire term, making installments predictable. A variable rate changes with market conditions, so installments can rise or fall over time.

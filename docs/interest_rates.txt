@@ -1,0 +1,9 @@
+Interest Rates
+
+Interest is the price of money. When a bank pays interest on a deposit, it is paying the customer for the use of their money. When a customer pays interest on a loan, they are paying the bank for borrowing.
+
+Simple interest is calculated only on the principal amount. Compound interest is calculated on the principal plus any previously earned interest, so the balance grows faster over time. Most savings products and loans in practice use compound interest.
+
+The annual percentage rate (APR) expresses the yearly cost of borrowing, including certain fees, and is used to compare loan offers fairly. The annual percentage yield (APY) expresses the yearly return on a deposit including compounding, and is used to compare savings products.
+
+Central banks set a policy interest rate, which is the rate at which commercial banks borrow from the central bank. When the policy rate rises, borrowing becomes more expensive across the economy, which tends to slow spending and reduce inflation. When the policy rate falls, borrowing becomes cheaper, which tends to encourage spending and investment.
